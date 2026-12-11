@@ -22,6 +22,10 @@ pnpm preview
 
 ビルド成果物は`dist/`に出力されます。
 
+## Cloudflare Web Analytics
+
+Cloudflare Web AnalyticsのBeaconを全ページに追加しています。
+
 ## 記事の管理
 
 - 記事は`src/content/posts/`にMarkdownまたはMDXで追加します。
